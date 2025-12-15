@@ -1,0 +1,188 @@
+/* ================= GLOBAL ================= */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;        /* light background */
+  color: #1f2937;
+}
+
+/* ================= PAGE CONTAINER ================= */
+
+.cyber-page {
+  max-width: 900px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  border-top: 5px solid #0b1c2d; /* dark accent */
+}
+
+/* ================= HEADINGS ================= */
+
+.cyber-page h2 {
+  color: #0b1c2d;            /* dashboard dark */
+  margin-bottom: 8px;
+}
+
+.cyber-page p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* ================= INPUT FIELDS ================= */
+
+.cyber-page input {
+  width: 100%;
+  padding: 13px;
+  margin: 14px 0;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.cyber-page input:focus {
+  outline: none;
+  border-color: #0b1c2d;
+}
+
+/* ================= BUTTONS ================= */
+
+.cyber-btn {
+  padding: 12px 26px;
+  background: #0b1c2d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.cyber-btn:hover {
+  background: #123456;
+}
+
+.cyber-btn-secondary {
+  padding: 12px 26px;
+  background: #ffffff;
+  color: #0b1c2d;
+  border: 1px solid #0b1c2d;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.cyber-btn-secondary:hover {
+  background: #0b1c2d;
+  color: #ffffff;
+}
+
+/* ================= QUIZ ================= */
+
+.quiz-progress {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 18px;
+}
+
+.quiz-question {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 24px 0;
+  line-height: 1.6;
+  color: #111827;
+}
+
+.quiz-options {
+  margin-top: 12px;
+}
+
+button.quiz-option {
+  width: 100%;
+  text-align: left;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #1f2937;
+  transition: 0.2s ease;
+}
+
+button.quiz-option:hover {
+  background: #eef2f7;
+  border-color: #0b1c2d;
+}
+
+/* ================= FOOTER ================= */
+
+.quiz-footer {
+  margin-top: 35px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ================= RESULT STATES ================= */
+
+.result-safe {
+  margin-top: 18px;
+  padding: 14px;
+  background: #ecfdf5;
+  color: #047857;
+  border-left: 5px solid #10b981;
+  border-radius: 6px;
+}
+
+.result-warning {
+  margin-top: 18px;
+  padding: 14px;
+  background: #fffbeb;
+  color: #92400e;
+  border-left: 5px solid #f59e0b;
+  border-radius: 6px;
+}
+
+.result-danger {
+  margin-top: 18px;
+  padding: 14px;
+  background: #fef2f2;
+  color: #991b1b;
+  border-left: 5px solid #ef4444;
+  border-radius: 6px;
+}
+
+/* ================= PASSWORD STRENGTH ================= */
+
+.strength-weak {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.strength-medium {
+  color: #d97706;
+  font-weight: bold;
+}
+
+.strength-strong {
+  color: #059669;
+  font-weight: bold;
+}
+
+/* ================= AWARENESS LIST ================= */
+
+.cyber-page ul {
+  margin-top: 18px;
+  padding-left: 22px;
+}
+
+.cyber-page li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #374151;
+}

@@ -1,0 +1,144 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* NAVBAR */
+.cs-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #0b1c2d;
+}
+
+.cs-logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.cs-logo span {
+  color: #4db8ff;
+}
+
+.cs-nav-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* BUTTONS */
+.cs-btn {
+  padding: 9px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.cs-btn-primary {
+  background: #4db8ff;
+  color: #0b1c2d;
+}
+
+.cs-btn-primary:hover {
+  background: #3aa6ec;
+}
+
+.cs-btn-outline {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+
+.cs-btn-outline:hover {
+  background: #ffffff;
+  color: #0b1c2d;
+}
+
+/* HERO */
+.cs-hero {
+  background: linear-gradient(135deg, #0b1c2d, #102a43);
+  color: white;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.cs-hero h1 {
+  font-size: 38px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.cs-hero p {
+  max-width: 700px;
+  margin: 20px auto;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.cs-hero-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* FEATURES */
+.cs-features {
+  padding: 60px 40px;
+  background: white;
+  text-align: center;
+}
+
+.cs-features h2 {
+  margin-bottom: 40px;
+}
+
+.cs-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.cs-feature-card {
+  background: #f4f6f8;
+  padding: 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.cs-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cs-feature-card h3 {
+  color: #0b1c2d;
+  margin-bottom: 10px;
+}
+
+/* WHY SECTION */
+.cs-why {
+  padding: 50px 40px;
+  background: #eef3f7;
+  text-align: center;
+}
+
+.cs-why p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+.cs-footer {
+  background: #0b1c2d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}

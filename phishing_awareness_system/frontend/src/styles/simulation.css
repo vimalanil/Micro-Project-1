@@ -1,0 +1,84 @@
+/* frontend/src/styles/simulation.css */
+
+.simulation-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f9fa; /* Light background to mimic many services */
+    font-family: Arial, sans-serif;
+}
+
+.login-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #3c4043;
+}
+
+.login-subtitle {
+    font-size: 16px;
+    color: #5f6368;
+    margin-bottom: 30px;
+}
+
+.login-input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.login-button {
+    width: 90%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.primary-btn {
+    background-color: #1a73e8; /* Blue color for primary action */
+    color: white;
+}
+
+.user-display {
+    text-align: left;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-bottom: 1px solid #dadce0;
+}
+
+.footer-links {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.footer-link {
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.educational-note {
+    margin-top: 30px;
+    padding: 10px;
+    border-top: 1px solid #eee;
+    font-size: 12px;
+    color: #999;
+}
